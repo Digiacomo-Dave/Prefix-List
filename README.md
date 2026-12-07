@@ -21,14 +21,14 @@ the work.
 
 Creating a prefix-list couldn't be simpler!
 
-1. Add your network prefixes to the `prefixs.txt` file.
+1. Add your network prefixes to the `prefixes.txt` file.
 2. Execute the `prefix-list.py` Python script.
 3. Open the generated `prefix_list_config.txt` file.
 4. Copy the configuration to your Cisco network devices.
 
 ## Example Input
 
-Add your network prefixes to `prefixs.txt`, one prefix per line.
+Add your network prefixes to `prefixes.txt`, one prefix per line.
 
 ```text
 10.10.0.0/16
@@ -66,7 +66,7 @@ configuration, ready for review and deployment.
 | File | Description |
 |------|-------------|
 | `prefix-list.py` | Python script that generates the prefix-list configuration |
-| `prefixs.txt` | Input file containing network prefixes |
+| `prefixes.txt` | Input file containing network prefixes |
 | `prefix_list_config.txt` | Generated Cisco prefix-list configuration |
 | `README.md` | Script documentation |
 
