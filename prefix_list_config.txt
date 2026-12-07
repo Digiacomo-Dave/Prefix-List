@@ -1,1 +1,3 @@
-#This file contains the script generated output
+# This file contains the script generated output
+# Exmaple output...
+# ip prefix-list MY-LIST seq 5 permit 10.10.0.0/16
